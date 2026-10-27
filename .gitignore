@@ -1,7 +1,6 @@
 .venv/
 __pycache__/
 *.pyc
-.env
 .pytest_cache/
 .coverage
 htmlcov/
@@ -14,3 +13,4 @@ validation/validation_set.json
 validation/results/
 /claude
 ./claude
+config.bat
